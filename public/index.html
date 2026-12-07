@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>JavaScript Spreadsheet vs. Data Grid: Which Should You Use?</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="sample.css" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <div>
+          <p class="eyebrow">JAVASCRIPT · TX SHEET CONTROL</p>
+          <h1>Records and workbooks, side by side</h1>
+          <p class="intro">
+            One application can use both models for different tasks.
+          </p>
+        </div>
+        <span class="badge">JavaScript</span>
+      </header>
+      <section class="actions">
+        <button id="update">Increase consulting to 8</button
+        ><button id="error">Try an unknown SKU</button
+        ><button id="restore">Restore quotation</button
+        ><button id="export">Download XLSX</button>
+      </section>
+      <p id="status" role="status">Starting spreadsheet…</p>
+      <h2>Record model · application-owned fields</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Order ID</th>
+            <th>Customer</th>
+            <th>Status</th>
+            <th>Amount</th>
+          </tr>
+        </thead>
+        <tbody id="records"></tbody>
+      </table>
+      <h2>Workbook model · editable inputs and cell formulas</h2>
+      <div id="sheet"></div>
+      <p id="formula" class="diagnostics"></p>
+    </main>
+    <script src="/sheet/tx-sheet-control.min.js"></script>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
